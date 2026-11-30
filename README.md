@@ -39,8 +39,6 @@ suocard具有以下优势：
 
 ## 充值费率（综合）
 
-<img width="571" height="788" alt="4" src="https://github.com/user-attachments/assets/cf73075a-58df-4012-b75f-b176c2d19c4f" />
-
 
 开卡费只需 3 U, 充值费率 2 %, 0 月。 此外，用户需充值兑换平台的USD，每笔只扣 0.2 U。注：需要预存 10 U
 
@@ -110,7 +108,7 @@ suocard具有以下优势：
     5， 支持 USDT 充值：适配虚拟货币充值需求，为有 USDT 支付习惯的用户提供便捷选择。 
     
     6， 邀请好友注册还获得好友消费金额30%的返佣。
-<img width="1654" height="898" alt="5" src="https://github.com/user-attachments/assets/2b3f50e0-6b46-4a23-9821-33fd2a1ca069" />
+
 
 
 ## 注册入口
