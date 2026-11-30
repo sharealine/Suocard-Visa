@@ -29,7 +29,7 @@ suocard具有以下优势：
     6，支持设置一次性使用，提高安全性。
 
 
-[👉 点击注册Suocard](https://suocard.com/auth?mode=register&invite_code=SC-I1KQU6VADKC35)
+[👉 点击注册Suocard](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)
 
 
 ## 主要卡号和用途选择
@@ -114,5 +114,5 @@ suocard具有以下优势：
 ## 注册入口
 
 
-[👉 注册Suocard](https://suocard.com/auth?mode=register&invite_code=SC-I1KQU6VADKC35)
+[👉 注册Suocard](https://suocard.com/register?source=partner&ref=00lcxda492bf2up)
 
